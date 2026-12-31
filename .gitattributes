@@ -1,0 +1,7 @@
+# Exclude Gowin FPGA bitstream files (.fs) from GitHub Linguist so they are not misdetected as F#
+*.fs binary linguist-generated=true linguist-vendored=true
+impl/** linguist-generated=true
+release/** linguist-generated=true
+docs/** linguist-documentation=true
+*.v linguist-language=Verilog
+*.sv linguist-language=SystemVerilog
